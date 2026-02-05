@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Timeline</title>
+
+  <style>
+    body{
+      background: white;
+      color: black;
+      padding: 5vw;
+    }
+
+    h1{ 
+      margin: 80px; 
+    }
+
+    .timeline{
+      position: relative;
+      margin-top: 30px;
+    }
+    .line{
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: relative;
+      height: 4px;
+      background: black;
+      margin: 140px 0;
+      padding: 0 10px;
+    }
+    .point{
+      flex: 1;
+      position: relative;
+      height: 260px;
+    }
+    .dot{
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%,-50%);
+      width: 16px;
+      height: 16px;
+      background: blueviolet;
+      border-radius: 50%;
+    }
+    .range{
+      position: absolute;
+      left: 50%;
+      transform: translateX(-50%);
+      font-size: 14px;
+      white-space: nowrap;
+    }
+    .top{
+      position: absolute;
+      left: 50%;
+      top: 10px;
+      transform: translateX(-50%);
+      text-align: center;
+      white-space: nowrap;
+    }
+    .bottom{
+      position: absolute;
+      left: 50%;
+      bottom: 10px;
+      transform: translateX(-50%);
+      text-align: center;
+      white-space: nowrap;
+    }
+    a{
+      color: black;
+      font-weight: bold;
+      font-size: 18px;
+    }
+    img{
+      width: 23px;
+      height: auto;
+      display: block;
+      margin: 8px auto;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>Shana‘ life</h1>
+
+  <div class="timeline">
+    <div class="line">
+      <div class="point">
+        <div class="top">
+          <a href="age-1.html">AGE 1-4</a>
+          <img src="arrowdown.png" alt="down arrow">
+        </div>
+        <span class="dot"></span>
+      </div>
+
+      <div class="point">
+        <div class="bottom">
+          <img src="arrowup.png" alt="up arrow">
+          <a href="age-4.html">AGE 4-7</a>
+        </div>
+        <span class="dot"></span>
+      </div>
+
+      <div class="point">
+        <div class="top">
+          <a href="age-7.html">AGE 7-12</a>
+          <img src="arrowdown.png" alt="down arrow">
+        </div>
+        <span class="dot"></span>
+      </div>
+
+      <div class="point">
+        <div class="bottom">
+          <img src="arrowup.png" alt="up arrow">
+          <a href="age-12.html">AGE 12-16</a>
+        </div>
+        <span class="dot"></span>
+      </div>
+
+      <div class="point">
+        <div class="top">
+          <a href="age-16.html">AGE 16-18</a>
+          <img src="arrowdown.png" alt="down arrow">
+        </div>
+        <span class="dot"></span>
+      </div>
+
+    </div>
+  </div>
+</body>
+</html>
